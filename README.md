@@ -165,7 +165,7 @@ The platform has a consistent and predictable Black Friday spike. Marketing and 
 ## File structure
 
 ```
-olist-sql-analysis-project/
+olist-sales-analysis/
 ├── data/                          (CSV source files, not pushed to GitHub)
 ├── queries/
 │   ├── 01_exploration.sql
@@ -199,8 +199,8 @@ This database is the live data source for a connected Power BI dashboard visuali
 |---|---|---|---|
 | 2 | Olist E-Commerce SQL Analysis | PostgreSQL 17, CTEs, Window Functions | This repo |
 | 3 | Olist Power BI Dashboard | Power BI, DAX, PostgreSQL Live Connection | [View](powerbi-dashboard/README.md) |
-| 4a | Safaricom SQL Financial Analysis | PostgreSQL 17, Primary Source Data | [View](https://github.com/Carl-ctrl-design/safaricom_sql_financial_analysis) |
-| 4b | Safaricom Power BI Dashboard | Power BI, DAX, PostgreSQL | [View](https://github.com/Carl-ctrl-design/safaricom_sql_financial_analysis/tree/main/powerbi-dashboard) |
+| 4a | Safaricom SQL Financial Analysis | PostgreSQL 17, Primary Source Data | [View](https://github.com/Carl-ctrl-design/safaricom-financial-analysis) |
+| 4b | Safaricom Power BI Dashboard | Power BI, DAX, PostgreSQL | [View](https://github.com/Carl-ctrl-design/safaricom-financial-analysis/tree/main/powerbi-dashboard) |
 
 ---
 

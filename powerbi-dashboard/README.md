@@ -159,7 +159,7 @@ customers (1) ---- (*) orders (1) ---- (*) order_items (*) ---- (1) products
 **Project 2: Olist SQL Analysis**
 The SQL analysis project built and populated the PostgreSQL database this dashboard connects to. The two projects use the same dataset intentionally: the SQL project provides the analytical foundation and this dashboard delivers the executive presentation layer.
 
-[View the SQL repository](https://github.com/Carl-ctrl-design/olist-sql-analysis-project)
+[View the SQL repository](https://github.com/Carl-ctrl-design/olist-sales-analysis)
 
 ---
 
@@ -176,10 +176,10 @@ The SQL analysis project built and populated the PostgreSQL database this dashbo
 
 | # | Project | Tools | Link |
 |---|---|---|---|
-| 2 | Olist SQL Analysis | PostgreSQL 17, CTEs, Window Functions | [View](https://github.com/Carl-ctrl-design/olist-sql-analysis-project) |
+| 2 | Olist SQL Analysis | PostgreSQL 17, CTEs, Window Functions | [View](https://github.com/Carl-ctrl-design/olist-sales-analysis) |
 | 3 | Olist Power BI Dashboard | Power BI, DAX, PostgreSQL | This repo |
-| 4a | Safaricom SQL Financial Analysis | PostgreSQL 17, Primary Source Data | [View](https://github.com/Carl-ctrl-design/safaricom_sql_financial_analysis) |
-| 4b | Safaricom Power BI Dashboard | Power BI, DAX, PostgreSQL | [View](https://github.com/Carl-ctrl-design/safaricom_sql_financial_analysis/tree/main/powerbi-dashboard) |
+| 4a | Safaricom SQL Financial Analysis | PostgreSQL 17, Primary Source Data | [View](https://github.com/Carl-ctrl-design/safaricom-financial-analysis) |
+| 4b | Safaricom Power BI Dashboard | Power BI, DAX, PostgreSQL | [View](https://github.com/Carl-ctrl-design/safaricom-financial-analysis/tree/main/powerbi-dashboard) |
 
 ---
 
