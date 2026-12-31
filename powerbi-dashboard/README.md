@@ -176,7 +176,6 @@ The SQL analysis project built and populated the PostgreSQL database this dashbo
 
 | # | Project | Tools | Link |
 |---|---|---|---|
-| 1 | Superstore Sales Analysis | Excel, PivotTables, KPI Dashboard | [View](https://github.com/Carl-ctrl-design/superstore-sales-analysis) |
 | 2 | Olist SQL Analysis | PostgreSQL 17, CTEs, Window Functions | [View](https://github.com/Carl-ctrl-design/olist-sql-analysis-project) |
 | 3 | Olist Power BI Dashboard | Power BI, DAX, PostgreSQL | This repo |
 | 4a | Safaricom SQL Financial Analysis | PostgreSQL 17, Primary Source Data | [View](https://github.com/Carl-ctrl-design/safaricom_sql_financial_analysis) |

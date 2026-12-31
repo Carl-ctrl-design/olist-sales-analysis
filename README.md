@@ -197,7 +197,6 @@ This database is the live data source for a connected Power BI dashboard visuali
 
 | # | Project | Tools | Link |
 |---|---|---|---|
-| 1 | Superstore Sales Analysis | Excel, PivotTables, KPI Dashboard | [View](https://github.com/Carl-ctrl-design/superstore-sales-analysis) |
 | 2 | Olist E-Commerce SQL Analysis | PostgreSQL 17, CTEs, Window Functions | This repo |
 | 3 | Olist Power BI Dashboard | Power BI, DAX, PostgreSQL Live Connection | [View](powerbi-dashboard/README.md) |
 | 4a | Safaricom SQL Financial Analysis | PostgreSQL 17, Primary Source Data | [View](https://github.com/Carl-ctrl-design/safaricom_sql_financial_analysis) |
