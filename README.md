@@ -209,7 +209,7 @@ This database is the live data source for a connected Power BI dashboard visuali
 
 **Carlton Waiti**, Data and Business Analyst, Nairobi, Kenya
 
-BSc Economics and Finance, Kenyatta University (2026)
+BSc Economics, Kenyatta University (2026)
 Google Data Analytics Professional Certificate
 
 [GitHub](https://github.com/Carl-ctrl-design) · [Portfolio](https://carl-ctrl-design.github.io/C.Waiti) · [LinkedIn](https://www.linkedin.com/in/carlton-waiti)
