@@ -189,7 +189,7 @@ olist-sql-analysis-project/
 **Project 3: Olist Power BI Dashboard**
 This database is the live data source for a connected Power BI dashboard visualising revenue trends, customer behaviour, logistics performance, and geographic distribution.
 
-[View the Power BI repository](https://github.com/Carl-ctrl-design/olist-powerbi-dashboard)
+[View the Power BI dashboard](powerbi-dashboard/README.md)
 
 ---
 
@@ -199,9 +199,9 @@ This database is the live data source for a connected Power BI dashboard visuali
 |---|---|---|---|
 | 1 | Superstore Sales Analysis | Excel, PivotTables, KPI Dashboard | [View](https://github.com/Carl-ctrl-design/superstore-sales-analysis) |
 | 2 | Olist E-Commerce SQL Analysis | PostgreSQL 17, CTEs, Window Functions | This repo |
-| 3 | Olist Power BI Dashboard | Power BI, DAX, PostgreSQL Live Connection | [View](https://github.com/Carl-ctrl-design/olist-powerbi-dashboard) |
+| 3 | Olist Power BI Dashboard | Power BI, DAX, PostgreSQL Live Connection | [View](powerbi-dashboard/README.md) |
 | 4a | Safaricom SQL Financial Analysis | PostgreSQL 17, Primary Source Data | [View](https://github.com/Carl-ctrl-design/safaricom_sql_financial_analysis) |
-| 4b | Safaricom Power BI Dashboard | Power BI, DAX, PostgreSQL | [View](https://github.com/Carl-ctrl-design/safaricom-powerbi-dashboard) |
+| 4b | Safaricom Power BI Dashboard | Power BI, DAX, PostgreSQL | [View](https://github.com/Carl-ctrl-design/safaricom_sql_financial_analysis/tree/main/powerbi-dashboard) |
 
 ---
 
